@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn[standard]
+pandas
+sqlalchemy
+psycopg2-binary
+pyarrow
+scikit-learn
+joblib
+python-dotenv
